@@ -2,13 +2,13 @@
 
 # Hi, I'm Iwan 👋
 
-I build **pragmatic developer tools** that make complex systems easier to understand, maintain, and use — from enterprise integrations and SQL analysis to documentation and Free Pascal libraries.
+I build **pragmatic developer tools** that make complex systems easier to understand, maintain, and use — from SQL analysis and numerical computing to documentation and Free Pascal libraries.
 
 I work with **Free Pascal, Python, SQL, R, and HTML/CSS/JavaScript**.
 
-## 🗺️ Currently building
+## 🔬 Currently building
 
-**[Integration Atlas](https://github.com/ikelaiah/integration-atlas)** — Map dependencies across scripts, databases, files and APIs, with evidence-backed relationships and change-impact analysis. Local-first by design.
+**[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** — Scientific, statistical and engineering maths for Free Pascal, from matrices and probability to geometry. Native code, no third-party runtime dependencies.
 
 ## 🛠️ Try my browser tools
 

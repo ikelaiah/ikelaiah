@@ -23,7 +23,7 @@ No installation, no account — and your data never leaves your browser.
 
 ## 📦 Free Pascal libraries
 
-Zero third-party runtime dependencies, tested on Windows and Linux. The most-used are pinned below.
+No third-party runtime dependencies, except DuckDB for duckdb-fp and OpenSSL for HTTPS in request-fp. Tested on Windows and Linux. The most-used are pinned below.
 
 **Build an app**
 - [cli-fp](https://github.com/ikelaiah/cli-fp) — command trees, validated options, generated help

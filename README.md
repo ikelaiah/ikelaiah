@@ -16,10 +16,17 @@ No installation, no account — and your data never leaves your browser.
 
 - **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)** — Explore SQL control flow, dependencies, lineage and ERDs.
 - **[Git Map](https://ikelaiah.github.io/git-map/)** — Learn Git branching, merging and recovery in a visual sandbox.
+- **[Regex Theatre](https://ikelaiah.github.io/regex-theatre/)** — Break down JavaScript regular expressions and inspect matches and capture groups.
+- **[Cron Compass](https://ikelaiah.github.io/cron-compass/)** — Decode cron schedules and preview when each job will run next.
 - **[PromptCurtain](https://ikelaiah.github.io/prompt-curtain/)** — Mask sensitive details before sharing prompts with AI.
 - **[First-Pass Triage](https://ikelaiah.github.io/first-pass-ticket-triage/)** — Get explainable P1–P4 suggestions for support tickets.
 - **[Quiet Response](https://ikelaiah.github.io/quiet-response/)** — Generate custom QR codes privately.
 - **[Airgap Table](https://ikelaiah.github.io/airgap-table/)** — Create, edit and tidy up Markdown tables securely.
+
+## 🌀 Recreational maths
+
+- **[WebGL Fractal Explorer](https://ikelaiah.github.io/webgl-fractal-explorer/)** — Zoom into the Mandelbrot set, the Burning Ship and other 2D fractals.
+- **[Forma](https://ikelaiah.github.io/webgl-3d-fractal-explorer/)** — Orbit 3D fractals, adjust the lighting and render a rotating view.
 
 ## 📦 Free Pascal libraries
 

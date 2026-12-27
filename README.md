@@ -2,7 +2,7 @@
 
 I build **[Free Pascal libraries](#user-content-free-pascal-libraries)** and **[browser tools](#user-content-browser-tools)**.
 
-I'm building **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for maths. Map queries with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
+I'm building **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for matrix algebra. Map queries with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
 
 [Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/) brings 100 virtual maths and science labs to the classroom. You can also [explore 2D and 3D fractals](#user-content-interactive-maths--science).
 

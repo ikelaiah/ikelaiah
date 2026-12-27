@@ -1,8 +1,10 @@
 # Hi, I'm Iwan 👋
 
-I build **[Free Pascal libraries](#free-pascal-libraries)** and **[browser tools](#browser-tools)**.
+I build **[Free Pascal libraries](#user-content-free-pascal-libraries)** and **[browser tools](#user-content-browser-tools)**.
 
 Explore **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for numerical computing or trace SQL dependencies with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
+
+For the classroom, I built [Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/), a collection of 100 virtual maths and science labs.
 
 ![A terminal connected to a database and documentation](assets/profile-hero.svg)
 
@@ -47,15 +49,18 @@ Tested on Windows and Linux. No third-party runtime dependencies except DuckDB f
 - [yaml-fp](https://github.com/ikelaiah/yaml-fp) — YAML 1.2.2 parsing and writing
 - [dotenv-fp](https://github.com/ikelaiah/dotenv-fp) — `.env` loading with typed, validated settings
 
-### Data & concurrency
+### Work with data
 
 - [mathlib-fp](https://github.com/ikelaiah/mathlib-fp) — matrices, probability, geometry and more across 13 domains (currently building)
 - [duckdb-fp](https://github.com/ikelaiah/duckdb-fp) — DuckDB from Free Pascal
 - [simplejson-fp](https://github.com/ikelaiah/simplejson-fp) — JSON with automatic memory management
+
+### Run tasks concurrently
+
 - [threadpool-fp](https://github.com/ikelaiah/threadpool-fp) — thread pool for parallel work
 - [threadsafecollections-fp](https://github.com/ikelaiah/threadsafecollections-fp) — thread-safe lists, maps and queues
 
-### Helpers
+### Strings and dates
 
 - [stringkit-fp](https://github.com/ikelaiah/stringkit-fp) — validation, casing, similarity and formatting for strings
 - [chronokit-fp](https://github.com/ikelaiah/chronokit-fp) — dates, business days and time zones

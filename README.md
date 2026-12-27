@@ -30,15 +30,22 @@ No installation, no account — and your data never leaves your browser.
 
 ## Free Pascal libraries
 
+**[FP Toolkit](https://ikelaiah.github.io/fp-toolkit/)** — Browse 14 open-source libraries for Lazarus and Free Pascal, check installation requirements and try the weather app example.
+
 Tested on Windows and Linux. No third-party runtime dependencies except DuckDB for duckdb-fp and OpenSSL for HTTPS in request-fp.
 
 ### Build an app
 
 - [cli-fp](https://github.com/ikelaiah/cli-fp) — command trees, validated options, generated help
-- [toml-fp](https://github.com/ikelaiah/toml-fp) — TOML 1.1 parsing and writing
-- [dotenv-fp](https://github.com/ikelaiah/dotenv-fp) — `.env` loading with typed, validated settings
+- [argparser-fp](https://github.com/ikelaiah/argparser-fp) — typed command-line options and positional arguments
 - [request-fp](https://github.com/ikelaiah/request-fp) — memory-safe HTTP client
 - [simplelog-fp](https://github.com/ikelaiah/simplelog-fp) — console and file logging with rotation
+
+### Manage configuration
+
+- [toml-fp](https://github.com/ikelaiah/toml-fp) — TOML 1.1 parsing and writing
+- [yaml-fp](https://github.com/ikelaiah/yaml-fp) — YAML 1.2.2 parsing and writing
+- [dotenv-fp](https://github.com/ikelaiah/dotenv-fp) — `.env` loading with typed, validated settings
 
 ### Data & concurrency
 
@@ -53,8 +60,9 @@ Tested on Windows and Linux. No third-party runtime dependencies except DuckDB f
 - [stringkit-fp](https://github.com/ikelaiah/stringkit-fp) — validation, casing, similarity and formatting for strings
 - [chronokit-fp](https://github.com/ikelaiah/chronokit-fp) — dates, business days and time zones
 
-## Recreational maths
+## Interactive maths & science
 
+- **[Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/)** — Run experiments in 100 free, open-source virtual labs, including lessons aligned with the NSW science syllabus.
 - **[WebGL Fractal Explorer](https://ikelaiah.github.io/webgl-fractal-explorer/)** — Zoom into the Mandelbrot set, the Burning Ship and other 2D fractals.
 - **[Forma](https://ikelaiah.github.io/webgl-3d-fractal-explorer/)** — Orbit 3D fractals, adjust the lighting and render a rotating view.
 

@@ -2,9 +2,9 @@
 
 I build **[Free Pascal libraries](#user-content-free-pascal-libraries)** and **[browser tools](#user-content-browser-tools)**.
 
-I'm building **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for numerical computing. Trace SQL dependencies with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
+I'm building **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for maths. Map queries with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
 
-For the classroom, I built [Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/), a collection of 100 virtual maths and science labs.
+[Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/) brings 100 virtual maths and science labs to the classroom. You can also [explore 2D and 3D fractals](#user-content-interactive-maths--science).
 
 ![A terminal connected to a database and documentation](assets/profile-hero.svg)
 

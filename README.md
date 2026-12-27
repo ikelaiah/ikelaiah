@@ -2,7 +2,7 @@
 
 I build **[Free Pascal libraries](#user-content-free-pascal-libraries)** and **[browser tools](#user-content-browser-tools)**.
 
-Explore **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for numerical computing or trace SQL dependencies with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
+I'm building **[mathlib-fp](https://github.com/ikelaiah/mathlib-fp)** for numerical computing. You can also trace SQL dependencies with **[SQL Cartographer](https://ikelaiah.github.io/sql-cartographer/)**.
 
 For the classroom, I built [Fieldwork Science](https://ikelaiah.github.io/fieldwork-science/), a collection of 100 virtual maths and science labs.
 
@@ -34,12 +34,14 @@ No installation, no account — and your data never leaves your browser.
 
 **[FP Toolkit](https://ikelaiah.github.io/fp-toolkit/)** — Browse 14 open-source libraries for Lazarus and Free Pascal, check installation requirements and try the weather app example.
 
+New to Object Pascal? Start with the [Free Pascal Cookbook](https://ikelaiah.github.io/free-pascal-cookbook/).
+
 Tested on Windows and Linux. No third-party runtime dependencies except DuckDB for duckdb-fp and OpenSSL for HTTPS in request-fp.
 
 ### Build an app
 
-- [cli-fp](https://github.com/ikelaiah/cli-fp) — command trees, validated options, generated help
-- [argparser-fp](https://github.com/ikelaiah/argparser-fp) — typed command-line options and positional arguments
+- [cli-fp](https://github.com/ikelaiah/cli-fp) — build multi-command CLI apps with option validation and generated help
+- [argparser-fp](https://github.com/ikelaiah/argparser-fp) — parse typed options and positional arguments in standalone programs
 - [request-fp](https://github.com/ikelaiah/request-fp) — memory-safe HTTP client
 - [simplelog-fp](https://github.com/ikelaiah/simplelog-fp) — console and file logging with rotation
 
@@ -51,7 +53,7 @@ Tested on Windows and Linux. No third-party runtime dependencies except DuckDB f
 
 ### Work with data
 
-- [mathlib-fp](https://github.com/ikelaiah/mathlib-fp) — matrices, probability, geometry and more across 13 domains (currently building)
+- [mathlib-fp](https://github.com/ikelaiah/mathlib-fp) — matrices, probability, geometry and more across 13 domains
 - [duckdb-fp](https://github.com/ikelaiah/duckdb-fp) — DuckDB from Free Pascal
 - [simplejson-fp](https://github.com/ikelaiah/simplejson-fp) — JSON with automatic memory management
 
